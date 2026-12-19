@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:32:06Z",
+ "generatedAt": "2026-12-19T06:15:32Z",
  "source": "https://app.aero.xyz/docs/security",
  "migrationOpen": 1792622048,
  "chains": {
@@ -8,18 +8,18 @@
    "symbol": "AERO",
    "ratio": 1.0,
    "totals": {
-    "paidBasis": 1780230326.5165274,
+    "paidBasis": 1780264879.2517579,
     "totalSupply": 2009929393.1692398,
-    "inEscrow": 1812357570.8654084,
-    "escrowSupply": 1815257279.112131,
-    "migrationLock": 1780230327.5165274,
-    "remainingLocked": 35026951.595603704,
-    "liquidOutside": 197571822.30383134
+    "inEscrow": 1812387715.7165513,
+    "escrowSupply": 1815286617.8136604,
+    "migrationLock": 1780264880.2517579,
+    "remainingLocked": 35021737.56190252,
+    "liquidOutside": 197541677.45268846
    },
-   "totalsAt": "2026-12-19T00:32:06Z",
+   "totalsAt": "2026-12-19T06:15:32Z",
    "events": {
-    "cursor": 72249757,
-    "head": 72249756,
+    "cursor": 72352789,
+    "head": 72352788,
     "hourly": {
      "1792620000": {
       "ve": 9329.372193017034,
@@ -7928,6 +7928,36 @@
       "veN": 1,
       "liq": 296.0966297635762,
       "liqN": 1
+     },
+     "1797642000": {
+      "ve": 0.0,
+      "veN": 0,
+      "liq": 241.42722727262176,
+      "liqN": 1
+     },
+     "1797645600": {
+      "ve": 0.0,
+      "veN": 0,
+      "liq": 17543.024910661945,
+      "liqN": 6
+     },
+     "1797649200": {
+      "ve": 0.0,
+      "veN": 0,
+      "liq": 11591.744925827106,
+      "liqN": 4
+     },
+     "1797652800": {
+      "ve": 123.00931328142774,
+      "veN": 1,
+      "liq": 0.0,
+      "liqN": 0
+     },
+     "1797660000": {
+      "ve": 5052.143373776591,
+      "veN": 2,
+      "liq": 1.385479557898239,
+      "liqN": 1
      }
     },
     "largest": [
@@ -7993,14 +8023,14 @@
      }
     ]
    },
-   "eventsAt": "2026-12-19T00:32:06Z",
+   "eventsAt": "2026-12-19T06:15:32Z",
    "ground": {
-    "maxTokenId": 132790,
-    "normalCount": 61103,
-    "normalAmount": 21807058.83602566,
-    "relayDepositCount": 5468,
+    "maxTokenId": 132792,
+    "normalCount": 61105,
+    "normalAmount": 21807452.39132263,
+    "relayDepositCount": 5464,
     "relayCount": 68,
-    "relayAmount": 13219892.759578044,
+    "relayAmount": 13214285.17058003,
     "top": [
      {
       "id": 70,
@@ -8231,7 +8261,7 @@
     "relays": [
      {
       "id": 10298,
-      "amount": 9177925.858214041,
+      "amount": 9172318.269216027,
       "end": 0,
       "permanent": true,
       "owner": "0xc9814f18a8751214f719de15c54d01b3d78ef14f",
@@ -8366,25 +8396,25 @@
      }
     ]
    },
-   "groundAt": "2026-12-19T00:32:06Z"
+   "groundAt": "2026-12-19T06:15:32Z"
   },
   "op": {
    "name": "OP Mainnet",
    "symbol": "VELO",
    "ratio": 0.044,
    "totals": {
-    "paidBasis": 2438908093.8391857,
+    "paidBasis": 2439218880.5882745,
     "totalSupply": 2688378729.44964,
-    "inEscrow": 2516148237.798641,
-    "escrowSupply": 2520334733.399164,
-    "migrationLock": 2438908094.8391857,
-    "remainingLocked": 81426638.55997849,
-    "liquidOutside": 172230491.6509986
+    "inEscrow": 2516262416.097426,
+    "escrowSupply": 2520414337.934321,
+    "migrationLock": 2439218881.5882745,
+    "remainingLocked": 81195456.34604645,
+    "liquidOutside": 172116313.35221386
    },
-   "totalsAt": "2026-12-19T00:32:06Z",
+   "totalsAt": "2026-12-19T06:15:32Z",
    "events": {
-    "cursor": 161020855,
-    "head": 161020854,
+    "cursor": 161031130,
+    "head": 161031129,
     "hourly": {
      "1792620000": {
       "ve": 69.91941809954521,
@@ -13345,8 +13375,32 @@
      "1797638400": {
       "ve": 0.0,
       "veN": 0,
-      "liq": 33588.525610526514,
-      "liqN": 6
+      "liq": 38128.433090080725,
+      "liqN": 7
+     },
+     "1797642000": {
+      "ve": 160183.51068004983,
+      "veN": 1,
+      "liq": 46205.8480557084,
+      "liqN": 4
+     },
+     "1797645600": {
+      "ve": 71767.80777242083,
+      "veN": 1,
+      "liq": 10358.819702845609,
+      "liqN": 2
+     },
+     "1797649200": {
+      "ve": 0.0,
+      "veN": 0,
+      "liq": 11839.495880078084,
+      "liqN": 2
+     },
+     "1797652800": {
+      "ve": 0.0,
+      "veN": 0,
+      "liq": 5891.359518221839,
+      "liqN": 1
      }
     },
     "largest": [
@@ -13412,14 +13466,14 @@
      }
     ]
    },
-   "eventsAt": "2026-12-19T00:32:06Z",
+   "eventsAt": "2026-12-19T06:15:32Z",
    "ground": {
     "maxTokenId": 34493,
-    "normalCount": 14446,
-    "normalAmount": 66509095.924903624,
-    "relayDepositCount": 1223,
+    "normalCount": 14445,
+    "normalAmount": 66438012.14676163,
+    "relayDepositCount": 1222,
     "relayCount": 33,
-    "relayAmount": 14917542.63507497,
+    "relayAmount": 14757444.199284801,
     "top": [
      {
       "id": 30816,
@@ -13650,7 +13704,7 @@
     "relays": [
      {
       "id": 20264,
-      "amount": 5696645.178233328,
+      "amount": 5536546.742443161,
       "end": 0,
       "permanent": true,
       "owner": "0x0840571af3726525f02378a47b2014193537f1d6",
@@ -13785,7 +13839,7 @@
      }
     ]
    },
-   "groundAt": "2026-12-19T00:32:06Z"
+   "groundAt": "2026-12-19T06:15:32Z"
   }
  }
 }
